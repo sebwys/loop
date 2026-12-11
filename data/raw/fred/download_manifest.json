@@ -9,11 +9,11 @@
       "dataset": "30-year fixed rate mortgage average in the United States, weekly"
     },
     "integrity": {
-      "sha256": "3828fbee24bd114df080241da85affd4003972a6d83f7c5d43221511b02feb55",
-      "size_kb": 45.6,
-      "row_count": 2906
+      "sha256": "c4517a0bf80d99a4d503b074ed4ecdf638d77ae817b4ae3cf7804c172b199048",
+      "size_kb": 45.7,
+      "row_count": 2907
     },
-    "version": "through 2026-12-03",
-    "downloaded_at": "2026-12-03T21:10:23Z"
+    "version": "through 2026-12-10",
+    "downloaded_at": "2026-12-11T11:08:48Z"
   }
 ]

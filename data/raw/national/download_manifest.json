@@ -9,12 +9,12 @@
       "dataset": "national indicators for the map's dashboard strip, one row per series and observation"
     },
     "integrity": {
-      "sha256": "46f34eb84436abf1f560ab6690e1147e89c08acc16c1df0c9ba8f18a2469e157",
-      "size_kb": 262.6,
-      "row_count": 10683
+      "sha256": "7213b9667504ce8d23637c5064325cfb12121331ff736b647a6c774bfaf7fda5",
+      "size_kb": 262.7,
+      "row_count": 10686
     },
-    "version": "through 2026-12-09",
-    "downloaded_at": "2026-12-10T09:57:12Z",
+    "version": "through 2026-12-10",
+    "downloaded_at": "2026-12-11T11:08:52Z",
     "notes": {
       "series": [
         "CPIAUCSL",
