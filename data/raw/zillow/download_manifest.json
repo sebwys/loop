@@ -9,12 +9,12 @@
       "dataset": "ZHVI, all homes, mid tier, smoothed, seasonally adjusted, monthly, metro"
     },
     "integrity": {
-      "sha256": "3c46d2ca278c39a3d6d90ae369fa8178eda73587b4a1f4147db308f55ebd42a1",
-      "size_kb": 4369.5,
+      "sha256": "ca37a4df9d503f1e84b6ddbbfbaa5a416b759d8f9e58607a029df8b581fdf4b8",
+      "size_kb": 4385.4,
       "row_count": 895
     },
-    "version": "through 2026-10-31",
-    "downloaded_at": "2026-11-17T04:10:39Z",
+    "version": "through 2026-11-30",
+    "downloaded_at": "2026-12-16T09:37:40Z",
     "notes": "Data provided by Zillow Research (zillow.com/research/data). Zillow terms of use apply."
   },
   {
@@ -27,12 +27,12 @@
       "dataset": "ZORI, all homes plus multifamily, smoothed, monthly, metro"
     },
     "integrity": {
-      "sha256": "a02ae5e8abaa692f411276fe75714c5148cae0a09cdaa687638241a86b212036",
-      "size_kb": 1065.7,
-      "row_count": 754
+      "sha256": "20f90f3208765d9dde09a1710dfb2ba5bb885c2fa60c0422cdeedee83f110b60",
+      "size_kb": 1068.3,
+      "row_count": 719
     },
-    "version": "through 2026-10-31",
-    "downloaded_at": "2026-11-17T04:10:39Z",
+    "version": "through 2026-11-30",
+    "downloaded_at": "2026-12-16T09:37:40Z",
     "notes": "Data provided by Zillow Research (zillow.com/research/data). Zillow terms of use apply."
   }
 ]
