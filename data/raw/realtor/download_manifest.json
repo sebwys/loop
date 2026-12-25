@@ -9,19 +9,19 @@
       "dataset": "Inventory core metrics, metro history: monthly listing price, active listings, days on market and price reductions, summarized to annual means and the newest month"
     },
     "integrity": {
-      "sha256": "6f1edc537535f98639268b7b780bda3fb6ff3dd34c2bcb794188679893d742b3",
+      "sha256": "6b2749532e0c1e41176545e314f3dae1380af3bff53dea977db5fd05471ca82f",
       "size_kb": 1354.1,
       "row_count": 37000
     },
-    "version": "through 2026-10",
-    "downloaded_at": "2026-11-25T20:05:24Z",
+    "version": "through 2026-11",
+    "downloaded_at": "2026-12-25T17:25:57Z",
     "notes": {
       "attribution": "Realtor.com Economic Research, realtor.com/research/data",
       "source_file": "RDC_Inventory_Core_Metrics_Metro_History.csv",
-      "source_sha256": "4fb7b03056fe9718d597ca7705d8468352a74667d88ed2cd610eca64849b8b89",
-      "source_size_kb": 32991.4,
-      "source_rows": 114700,
-      "source_newest_month": "2026-10",
+      "source_sha256": "94e5b471a9bb7e0cbd16889e56519c0d807ba70b86b5e635b91e2831ccaad670",
+      "source_size_kb": 33274.8,
+      "source_rows": 115625,
+      "source_newest_month": "2026-11",
       "full_years": [
         2017,
         2018,
@@ -33,7 +33,7 @@
         2024,
         2025
       ],
-      "quality_flagged_rows": 14312,
+      "quality_flagged_rows": 14398,
       "metrics": {
         "median_listing_price": "median_listing_price as published",
         "active_listings": "active_listing_count as published",

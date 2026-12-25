@@ -14,7 +14,7 @@
       "row_count": 972
     },
     "version": "2024 Gazetteer",
-    "downloaded_at": "2026-09-17T06:07:38Z",
+    "downloaded_at": "2026-12-25T16:34:05Z",
     "notes": {
       "county_gazetteer": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip",
       "delineation": "https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/list1_2023.xlsx",
@@ -36,7 +36,7 @@
       "row_count": 2054
     },
     "version": "omb july 2023 delineation",
-    "downloaded_at": "2026-09-17T06:07:38Z",
+    "downloaded_at": "2026-12-25T16:34:05Z",
     "notes": {
       "cbsas": 972
     }
@@ -56,7 +56,7 @@
       "row_count": 6074
     },
     "version": "omb february 2013, september 2018 and july 2023 delineations",
-    "downloaded_at": "2026-09-17T06:07:38Z",
+    "downloaded_at": "2026-12-25T16:34:05Z",
     "notes": {
       "vintages": [
         "2014",
@@ -80,12 +80,12 @@
       "dataset": "county population (B01003_001E) at each acs vintage, the weight behind a county that moved"
     },
     "integrity": {
-      "sha256": "6b46fe8998e1de0db63addd0655428980fecc709ac4474b181b75420e3f57741",
+      "sha256": "7f53b7622c6eaa38539dfc30e7ba4977d4b1e670fefd6d9872d0bfe0a485806b",
       "size_kb": 179.0,
       "row_count": 9662
     },
     "version": "ACS 5-year 2014, 2019, 2024",
-    "downloaded_at": "2026-09-17T06:07:38Z",
+    "downloaded_at": "2026-12-25T16:34:05Z",
     "notes": {
       "table": "B01003_001E",
       "vintages": [

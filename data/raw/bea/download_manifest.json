@@ -3,18 +3,18 @@
     "filename": "metrics.csv",
     "file_format": "CSV",
     "source": {
-      "endpoint": "https://apps.bea.gov/api/data?method=GetData&datasetname=Regional&TableName=CAINC1&GeoFips=COUNTY&Year=2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024",
+      "endpoint": "https://apps.bea.gov/api/data?method=GetData&datasetname=Regional&TableName=CAINC1&GeoFips=COUNTY&Year=2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",
       "provider": "U.S. Bureau of Economic Analysis",
       "access_method": "Direct HTTP download",
       "dataset": "Regional Economic Accounts, CAINC1 personal income summary, county rows summed to cbsa and metropolitan division codes, annual"
     },
     "integrity": {
-      "sha256": "33a447c183315eab02a2a2150054e6e3f921fa8f487ccdc6b3e9f53c4770c6cf",
-      "size_kb": 1144.3,
-      "row_count": 31716
+      "sha256": "88210785adc97977cbdf17f92c5853e698e136a67b8edef59e1d3448ff16a4eb",
+      "size_kb": 1248.6,
+      "row_count": 34602
     },
-    "version": "CAINC1 county rollup, 2014 through 2024",
-    "downloaded_at": "2026-10-27T01:22:20Z",
+    "version": "CAINC1 county rollup, 2014 through 2025",
+    "downloaded_at": "2026-12-25T16:34:54Z",
     "notes": {
       "metrics": {
         "bea_personal_income": {
@@ -67,7 +67,7 @@
         "09015": "09150"
       },
       "delineation": "https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/list1_2023.xlsx",
-      "years": "2014 through 2024",
+      "years": "2014 through 2025",
       "next_year_probed": "2026 not published",
       "cbsa_codes": 962
     }
@@ -82,12 +82,12 @@
       "dataset": "CAINC1 line 1, bea_personal_income, every county"
     },
     "integrity": {
-      "sha256": "746d126837adf58dfa02d2733b890822e4749836fbe0a7f9a5fd5238c8227a89",
-      "size_kb": 5200.2,
-      "row_count": 34639
+      "sha256": "aa3018c4906eeb16ac55e95e60947dac5da05e173efa13062438e36380996a8c",
+      "size_kb": 5673.0,
+      "row_count": 37788
     },
-    "version": "CAINC1 line 1 through 2024",
-    "downloaded_at": "2026-10-27T01:22:20Z",
+    "version": "CAINC1 line 1 through 2025",
+    "downloaded_at": "2026-12-25T16:34:55Z",
     "notes": {
       "metric": "bea_personal_income",
       "unit": "Thousands of dollars",
@@ -95,8 +95,8 @@
       "year_requests": [
         "2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
       ],
-      "rows_received": 34639,
-      "rows_kept": 34639
+      "rows_received": 37788,
+      "rows_kept": 37788
     }
   },
   {
@@ -109,12 +109,12 @@
       "dataset": "CAINC1 line 2, bea_population, every county"
     },
     "integrity": {
-      "sha256": "eb54f70121cf2575c15000749b9e95f2fdee674619dd3549266903fdadf55c64",
-      "size_kb": 5504.1,
-      "row_count": 34639
+      "sha256": "e633e793f5f76c1f90118d68fbd59d92afa538f67258c38e41c16b333417f4d2",
+      "size_kb": 6004.0,
+      "row_count": 37788
     },
-    "version": "CAINC1 line 2 through 2024",
-    "downloaded_at": "2026-10-27T01:22:21Z",
+    "version": "CAINC1 line 2 through 2025",
+    "downloaded_at": "2026-12-25T16:34:55Z",
     "notes": {
       "metric": "bea_population",
       "unit": "Number of persons",
@@ -122,8 +122,8 @@
       "year_requests": [
         "2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
       ],
-      "rows_received": 34639,
-      "rows_kept": 34639
+      "rows_received": 37788,
+      "rows_kept": 37788
     }
   }
 ]
